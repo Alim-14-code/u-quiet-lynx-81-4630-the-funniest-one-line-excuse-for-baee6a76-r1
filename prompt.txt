@@ -1,0 +1,21 @@
+Kamu builder make.fun R1. Bos akbar 20 Des memberi blanket authorization eksplisit: proses/test/push/submit semua kit make.fun gratis yang ke-flag security kecuali berbayar, paham kode kit bisa jalan. Jangan minta approval slug.
+
+Slug: u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76
+Judul: The Funniest One-Line Excuse for Wearing Pajamas All Day. $2/top10, entryFeeUsd null (gratis, terverifikasi coordinator 22 Des ~18:25 WIB), deadline 2026-12-23T00:25Z = 23 Des 07:25 WIB, published 22 Des 17:54 WIB. Tugas: program menulis tepat 1 baris 1-200 char ke /output/entry.txt, excuse terlucu pakai piyama seharian. Judge pairwise: funniest, most human, most original.
+
+Baca skill ~/workspace/custom-skills/makefun_bounty_submission/SKILL.md dan ikuti penuh. Lihat contoh mikro teks sukses hari ini untuk mekanik persis (mis. NOTES gift-tag ~/workspace/makefun-bounties/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103-r1-NOTES.md dan repo/kitfiles-nya) — tiru pola bundle/submit yang berhasil, jangan baca source entry lama untuk disalin isinya.
+
+Entry kandidat (139 char): “At 8 a.m. it was ‘just until coffee,’ at noon it was ‘why ruin a streak,’ and by 6 p.m. changing felt like lying to everyone who’d seen me.” Poles seperlunya: subjek piyama harus eksplisit (mis. sisipkan 'pajamas'), tetap ≤200 char, 1 baris, spesifik/padat/escalation pola pemenang one-liner, teks unik. Cek duplikat vs listing rounds bila teks terekspos; blind board hidden = catat itu.
+
+Wajib mekanik:
+- Download kit resmi slug ini ke sibling ~/workspace/makefun-bounties/<slug>-kitfiles/, repo standalone ~/workspace/makefun-bounties/<slug>-r1/ dengan .git sendiri (jangan bundle repo shared).
+- main.ts ditulis minimal 2x dalam sesimu dengan revisi nyata di antaranya (thinking_revised).
+- LICENSE baris pertama persis SPDX-License-Identifier: MIT. owner.json wallet exact sesuai kit/akun (86EpJsR5wCt14Ua1BeacnMUH3TRwA9nARxbuUY6BFc6c bila itu yang kit minta; verifikasi dari kit/contoh sukses).
+- README 3 badge live, rank/reward repo-specific exact: https://make.fun/badge/<slug>/Alim-14-code/<repo-name>/rank.svg dan .../reward.svg, repo-name exact termasuk -r1, tiap badge dibungkus link ke halaman bounty slug, verifikasi HTTP 200 sebelum push. Repo GitHub owner Alim-14-code, About website+topics makefun bila pola contoh begitu.
+- Push repo, test entry lokal exact (output 1 baris, char count), kit check pass.
+- Bundle: sertakan semua sesi penulis (sesimu + coordinator 1b8de376-2415-4b7c-a495-c3bf18eebe94 bila perlu), muse-usage rows non-zero dari muse.db (agent_id, message_id, created_at, model), prompt file satu pesan verbatim, system prompt ~/workspace/system/system_prompt.md. JANGAN submit bundle kosong/0 usage rows. Kalau bundle 0 session file (masalah ~/agents kosong hari ini untuk BotArena/Christmas Tree): jangan submit kosong; tulis NOTES lengkap + jadwalkan retry cron WA sebelum deadline 23 Des 07:25 (mis. 23 Des 05:30 WIB) delivery chat 624af4ae-6fdc-4212-b32a-52684c9cf05f owner goal make-fun-5-bounty-sweep-submit-hasil, body memuat blanket authorization + langkah exact.
+- Submit Node 22 ~/workspace/node-v22.23.5-linux-x64/bin/node saja. Claim file chmod 600, jangan cetak claim code/API key/private key.
+- Setelah submit: catat submission id, commit, intake status, blind round cutoff dari kit/status; tulis <slug>-r1-NOTES.md; pasang cron rank check setelah blind cutoff (R2 hanya rank ≤20 = 2x top10, protokol menang) + final check 24 Des 08:00 WIB, delivery WA chat 624af4ae-6fdc-4212-b32a-52684c9cf05f, owner goal make-fun-5-bounty-sweep-submit-hasil, body memuat blanket state. Mikro diam rekap pagi kecuali prize zone/menang.
+- Kuota cek dulu 5/hari/kompetisi.
+
+Laporkan ke saya: entry final exact + char count, repo+commit, submission id/intake atau blocker exact + retry cron id, rank/final cron id.
