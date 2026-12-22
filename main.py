@@ -15,7 +15,15 @@ ENTRY = (
 )
 
 
+def _self_check() -> None:
+    """Assert entry is exactly one line, ≤200 chars, non-blank."""
+    assert 1 <= len(ENTRY) <= 200, f"length {len(ENTRY)} not in 1..200"
+    assert "\n" not in ENTRY and "\r" not in ENTRY, "entry contains newline"
+    assert ENTRY.strip() == ENTRY, "entry has leading/trailing whitespace"
+
+
 def main() -> None:
+    _self_check()
     if not 1 <= len(ENTRY) <= 200 or "\n" in ENTRY or not ENTRY.strip():
         raise ValueError("entry must be one non-blank line of 1-200 characters")
     out_dir = (

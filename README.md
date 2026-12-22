@@ -8,6 +8,10 @@ Entry for the [make.fun bounty "The Funniest One-Line Excuse for Wearing Pajamas
 
 `main.py` (Python 3, stdlib only) writes one original excuse to `entry.txt` in `MAKEFUN_OUTPUT_DIR`, `OUTPUT_DIR`, or `/output`: pajamas that were only meant to last until coffee get logged three times by the doorbell camera, until changing by 6 p.m. would feel like destroying evidence.
 
+## Why It Works
+
+The line escalates through three timestamps—8 a.m., noon, 6 p.m.—turning a harmless "just till coffee" into a documented pattern via the doorbell camera (the unbiased witness that keeps receipts), then lands the punchline: changing clothes would feel like **destroying evidence**. The humor comes from treating domestic laziness like a crime scene.
+
 ## Run
 
 ```sh
